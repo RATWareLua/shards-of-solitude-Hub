@@ -67,7 +67,7 @@ namespace menu
     void draw()
     {
         ImGui::SetNextWindowSize(ImVec2(340, 0), ImGuiCond_FirstUseEver);
-        ImGui::Begin("SoS - Exorcism", &cfg::g.menu_open);
+        ImGui::Begin("Malware", &cfg::g.menu_open);
 
         if (ImGui::CollapsingHeader("ESP", ImGuiTreeNodeFlags_DefaultOpen))
         {
