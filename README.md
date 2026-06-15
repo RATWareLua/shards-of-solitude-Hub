@@ -47,13 +47,13 @@ cmake -S . -B build -A x64 && cmake --build build --config Release
 cmake -S . -B build -A x64; if ($LASTEXITCODE -eq 0) { cmake --build build --config Release }
 ```
 ## Usage
-
 > Supports manual map and LoadLibrary injection
-1. Download [PreCompiled](https://github.com/RATWareLua/shards-of-solitude-ESP/releases/download/PreCompiled/sos_internal.dll) or compile from [Source](https://github.com/RATWareLua/shards-of-solitude-ESP/archive/refs/tags/PreCompiled.zip) cheat sample
-2. Launch any injector
-3. Inject .dll into "Project_Exorcism-Win64-Shipping.exe"
-4. Press Insert to open menu (On some laptops and keyboards you need to press Fn + Del)
-5. If needed cheat can be unloaded via pressing END button
+
+1. Download precompiled [DLL](https://github.com/RATWareLua/shards-of-solitude-ESP/releases/download/PreCompiled/sos_internal.dll) or build from [source](https://github.com/RATWareLua/shards-of-solitude-ESP/archive/refs/tags/PreCompiled.zip)
+2. Launch any injector. Recommended: [ExtremeInjector](https://github.com/master131/ExtremeInjector/releases/tag/v3.7.3)
+3. Inject .dll into `Project_Exorcism-Win64-Shipping.exe`
+4. Press `Insert` to open menu (`Fn + Del` on some laptops)
+5. Press `End` to unload
 
 
 ## Authors
