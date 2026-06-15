@@ -1,7 +1,9 @@
 
 # Shards of Solitude ESP
 
-Simple internal ESP for Shards of Solitude (SoS) for game version 1.2.2
+Simple internal ESP for Shards of Solitude (SoS) for game version 1.2.2.
+
+> ⚠️ Rough release. No active maintenance planned.
 ## Features
 - Ghost ESP
 - Item ESP
