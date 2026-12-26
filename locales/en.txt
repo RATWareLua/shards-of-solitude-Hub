@@ -1,0 +1,374 @@
+# SoSHub, English. The reference language: other files must have the same keys.
+# One text per line: key = text. Lines that start with # are comments, \n is a line break.
+# {} is where the hub puts a value. Keep every {…} exactly as it is in en.txt; to change their
+# order, number them: {1} … {0}. The build checks the keys and the values of every language.
+
+# Name of the language in the language itself
+language.name = English
+
+# Side menu
+menu.hide = {} hides the menu
+menu.waiting = Waiting for the game
+menu.no_ending = No ending chosen
+
+# Shared bits
+common.yes = yes
+common.no = no
+common.open = open
+common.found = found
+common.not_set = not set yet
+common.meters = {:.0f} m
+
+# Levels
+level.menu = Main menu
+level.prologue = Prologue
+level.easy = Training
+level.normal = Normal
+level.hard = Hard
+level.hell = Hell
+level.ultra_hell = Madness
+level.silent = Lights Out
+level.final_fight = Final fight
+
+# Plan for the chosen ending
+plan.title = Plan
+plan.no_target = Choose an ending, and the tasks for it will be here.
+plan.other_level = “{}” cannot be reached on this level.
+plan.levels = Levels:
+plan.go = Where to play it
+
+# Endings, called as in the achievements of the game
+ending.despair = Despair
+ending.despair.condition = Spend five minutes in the first room without a step outside.
+ending.resignation = Resignation to Fate
+ending.resignation.condition = Choose to stay with Miyuki instead of leaving, then go back to her.
+ending.together = Together. Forever.
+ending.together.condition = Open the exit and leave.
+ending.no_escape = No Escape
+ending.no_escape.condition = Lock Miyuki in the circle, then leave through the exit.
+ending.belong_to_me = You Belong To Me
+ending.belong_to_me.condition = Leave through the exit without locking Miyuki in the circle.
+ending.reconciliation = Reconciliation
+ending.reconciliation.condition = Finish the ritual.
+ending.liberation = Liberation
+ending.liberation.condition = Lock Miyuki in the circle, give her the cursed item and win the final fight.
+
+# Ritual page
+ritual.circle = Circle
+ritual.no_circle = There is no circle on this level.
+ritual.name = Name
+ritual.date = Date of death
+ritual.offerings = Offerings
+ritual.offerings_carried = Offerings with you
+ritual.in_circle = in the circle
+ritual.stage = State
+ritual.stage_asleep = asleep
+ritual.stage_awake = waits for answers
+ritual.stage_answered = waits for the offerings
+ritual.stage_waits = waits for Miyuki
+ritual.stage_trapped = Miyuki is inside
+ritual.ghost_near = Miyuki is too close, the circle will not take the offerings.
+ritual.code = Padlock code
+ritual.picture = Correct picture
+ritual.exit_nailed = The exit is nailed up with {} planks. Only the crowbar takes them off.
+ritual.exit_free = No planks on the exit any more.
+ritual.pockets = You have
+name.izanami = Izanami
+name.remi = Remi
+date.april_8 = April 8
+date.june_23 = June 23
+date.december_13 = December 13
+
+# Radar page
+group.goal = For the ritual and the exit
+group.supply = Supplies
+group.place = Places
+group.danger = Dangers
+radar.routes = Routes on the map
+radar.follow = Keep me in the middle
+radar.taking = Taking pictures of the level…
+radar.spent = Already used
+radar.click = Click to pick or drop it
+radar.glass = Crouch, and it does not hurt you
+radar.door = Door
+radar.door_open = Open
+radar.door_shut = Closed, no key needed
+radar.door_broken = The lock is broken: it does not open
+radar.blocked = way is blocked
+radar.my_storey = My floor
+radar.storey_and_distance = {}, {:.0f} m
+storey.main = Main floor
+storey.halls = Halls
+storey.basement = Basement
+radar.clear = Drop my picks
+
+# Things in the level
+thing.offering_first = First offering
+thing.offering_second = Second offering
+thing.offering_third = Third offering
+thing.name_letter = Note with the name
+thing.date_letter = Note with the date
+thing.picture_letter = Note about the picture
+thing.picture = Picture
+thing.right_picture = The right picture
+thing.wrong_picture = A wrong picture
+thing.picture_chest = Cursed item
+thing.circle = Circle
+thing.exit = Exit
+thing.exit_key = Exit key
+thing.crowbar = Crowbar
+thing.key_a = Key 3
+thing.key_b = Key 2
+thing.locked_door = Locked door
+thing.padlock = Padlock
+thing.code = Padlock code
+thing.pistol = Pistol
+thing.bullets = Bullets
+thing.flashlight = Pistol flashlight
+thing.phone = Phone
+thing.candle = Candle
+thing.medkit = Medkit
+thing.health = Pills
+thing.fake_health = Fake pills
+thing.drink = Water bottle
+thing.trap_part = Rope
+thing.knife = Knife
+thing.diary = Diary
+thing.music_box = Vintage radio
+thing.generator = Generator
+thing.locker = Wardrobe
+thing.calm_circle = Calming ritual
+thing.laptop = Camera laptop
+thing.wardrobe = Costumes
+thing.note = Note on the guilty
+thing.trap_for_player = Trap
+thing.trap_for_ghost = Trap for Miyuki
+thing.ghost_trap = Miyuki’s bear trap
+thing.broken_glass = Broken glass
+thing.ghost = Miyuki
+thing.clone = Miyuki’s clone
+thing.heart = Heart
+
+# Cheats page
+cheats.peaceful = Peaceful Miyuki
+cheats.peaceful_about = She walks beside you like a friend: no attacks, no traps, no shouts, and she leaves the switches alone
+cheats.no_peace_here = Does not work in the final fight
+cheats.immortal = Immortality
+cheats.immortal_about = Health stays full
+cheats.endless_stamina = Endless stamina
+cheats.endless_stamina_about = Run as long as you like
+cheats.endless_ammo = Endless ammo
+cheats.endless_ammo_about = The pistol is always loaded
+cheats.noclip = Fly through walls
+cheats.noclip_about = WASD fly along your look, Space up, left Ctrl down, Shift faster
+cheats.speed = Speed
+cheats.speed_about = Of walking, running and flying
+cheats.no_player = The level has not started yet.
+cheats.health = Health
+cheats.stamina = Stamina
+cheats.rounds = Bullets
+cheats.no_pistol = You have no pistol yet
+cheats.no_ghost = She is not on this level.
+ghost.friendly = friendly
+ghost.hunting = hunting
+ghost.furious = furious
+ghost.demon = demon
+ghost.in_trap = in a trap
+ghost.absent = not here
+ghost.peaceful = peaceful
+ghost.sees_you = sees you
+
+# Run page
+run.now = Now
+run.restart = Restart this level
+run.menu = Main menu
+run.record = Clean run
+run.no_trap_used = No trap used
+run.never_trapped = Never caught in a trap
+run.no_music_box = No radio used
+run.no_picture_failed = No wrong picture pressed
+run.choose = choose
+run.chosen = chosen
+run.elsewhere = other level
+
+# Settings page
+settings.language = Language
+settings.look = Look
+settings.scale = Size of the interface
+settings.scale_about = Relative to the height of the screen
+settings.goal = Open tasks
+settings.goal_about = Of the chosen ending, while the menu is closed
+settings.hub = Hub
+settings.key = Menu key
+settings.key_about = Opens and closes this menu. Click to change it
+settings.key_press = Press a new key. Esc keeps the old one
+settings.hub_about = Settings and cheats are saved by themselves to Documents\SoSHub and work again on the next start. Unloading removes the hub from the game and turns all cheats off.
+settings.unload = Unload the hub
+settings.above = one floor up
+settings.below = one floor down
+
+# Messages
+status.opening = Opening: {}
+problem.settings = the settings were not saved
+problem.build = this is another version of the game
+problem.names = the name table of the game cannot be read
+problem.classes = the game is still loading its classes
+problem.fields = the fields of the game cannot be read, the hub needs an update
+
+# Sight through walls
+sight.ghost = Mark Miyuki
+sight.ghost_about = Her mood and distance on the screen. An arrow at the edge shows where she is when you look away.
+sight.items = Mark items
+sight.items_about = Names and distances of the items the map shows. What the plan needs is seen from anywhere.
+sight.way = Way on the floor
+sight.way_about = The routes of the map, drawn on the floor of the level up to the thing you need.
+sight.range = Range of the marks
+sight.range_about = For items that are not in the plan
+
+# Sections, pages, tasks, radar and coats
+section.plan = Plan
+section.map = Map
+section.sight = Sight
+section.cheats = Cheats
+section.run = Run
+section.settings = Settings
+page.tasks = Tasks
+page.circle = Circle and lock
+page.map = Map of the level
+page.radar = Radar
+page.ghost_sight = Miyuki
+page.item_sight = Items
+page.marks = Marks
+page.cheats = Cheats
+page.endings = Endings
+page.levels = Levels
+page.menu = Menu
+page.signs = Signs
+page.tasks_about = What can be done now, and what has to wait
+page.circle_about = Answers for the circle and the code of the padlock
+page.map_about = Everything that lies in the level, seen from above
+page.radar_about = The small map while the menu is closed
+page.ghost_sight_about = How you see her through walls and in plain sight
+page.item_sight_about = How you see items through walls and in plain sight
+page.marks_about = What is shown over the game while you play
+page.cheats_about = What you are allowed, and what she is not
+page.endings_about = The chosen ending sets the tasks, the goals on the map and the routes
+page.levels_about = A click starts the level from the beginning
+page.menu_about = Language, size and key
+page.signs_about = What the signs on the map and on the screen mean
+
+tasks.now = Now, in any order
+tasks.later = Later
+tasks.done = Done
+tasks.after = after: {}
+tasks.behind = behind: {}
+tasks.optional = only for the achievement
+tasks.progress = {} of {}
+tasks.nothing_left = Everything is done.
+tasks.nothing_now = Nothing can be done right now.
+
+task.trial = Get out of the trial
+task.trial_first_note = A maze. Any way out is good.
+task.trial_second_note = Only one way out is right, a wrong one takes half of your health. The right one is marked.
+task.padlock = Open the padlock
+task.padlock_note = What you need lies behind this door.
+task.door_a = Unlock door 3
+task.door_b = Unlock door 2
+task.door_note = What you need lies behind this door.
+task.answers = Answer the circle
+task.answers_note = The circle is silent until you read a note of the exorcists. A right answer throws you into a short trial.
+task.offerings = Collect the three offerings
+task.offerings_note = The circle takes all three at once, there is no need to carry them one by one.
+task.cursed_thing = Get the cursed item
+task.cursed_thing_note = The right picture opens the cabinet.
+task.planks = Free the exit
+task.planks_note = Only the crowbar takes planks off.
+task.exit_key = Take the exit key
+task.exit_key_note = It lies on a table in the locked room.
+task.exit_key_stay_note = Miyuki comes and asks. Choose “Give Up”.
+task.exit_key_leave_note = Miyuki comes and asks. Choose “Escape”, and she becomes furious.
+task.capture = Lock Miyuki in the circle
+task.capture_note = Lay the offerings while she is away, or the circle refuses them. Then let her follow you through it.
+task.banish = Finish the ritual
+task.banish_note = Lay the offerings while she is away, or the circle refuses them. When she steps in, the ending begins by itself.
+task.leave = Leave through the exit
+task.leave_note = She is furious by then: take a short way to the exit.
+task.leave_alone_note = Miyuki must not be locked in the circle, or the ending will be another one.
+task.leave_safe_note = Miyuki has to be locked in the circle at that moment.
+task.return = Go back to the first room
+task.return_note = She does not attack any more.
+task.give = Give Miyuki the cursed item
+task.give_note = She has to be locked in the circle. The final fight begins at once.
+task.questions = Ask Miyuki both questions
+task.questions_note = The ending does not need it. After the cursed item it is too late.
+task.heart = Destroy the heart
+task.heart_note = It jumps between five spheres. The mark shows the one it is in now.
+task.wait = Stay in the first room
+task.wait_note = About five minutes. One step outside, and this ending is lost.
+part.trial_exit = The way out
+part.padlock = Set the code
+part.door = The door
+part.letter = Read an exorcist’s note
+part.place = Lay the three offerings in the circle
+part.lure = Lure her inside
+part.picture = Press the right picture
+part.cursed_thing = Take it out of the cabinet
+part.planks = Tear the planks off
+part.leave = The exit
+part.return = Step into the first room
+part.give = Speak to her at the circle
+part.questions = Speak to her at the circle
+part.wait = Wait for the ending
+thing.first_trial_exit = Way out of the maze
+thing.second_trial_exit = Exit of the second trial
+thing.right_exit = The right way out
+thing.wrong_exit = A wrong way out
+
+radar.on = Show the radar
+radar.on_about = The small map in a corner of the game
+radar.turns = Turn with the look
+radar.turns_about = Where you look is always up
+radar.round = Round
+radar.round_about = A round window instead of a square one
+radar.ways = Routes on the radar
+radar.ways_about = The same ones as on the map
+radar.size = Size
+radar.zoom = Zoom
+radar.opacity = Opacity
+radar.corner = Corner
+radar.filter_about = The radar shows the same things as the map. Choose them there.
+
+sight.hidden = Behind walls
+sight.visible = In plain sight
+sight.material = Material
+sight.color = Colour
+sight.own_color = Own
+sight.own_ghost_about = Own colour: pale while she is calm, as her eyes when they burn.
+sight.own_item_about = Own colour: every kind of item has one, the same as on the map.
+sight.strength = Strength
+sight.worn_none = None
+sight.worn_all = All
+sight.worn_count = {} of {} chosen
+sight.worn = Which items
+material.none = None
+material.solid = Solid
+material.glass = Glass
+material.metal = Metal
+material.velvet = Velvet
+material.neon = Neon
+material.hologram = Hologram
+material.mesh = Wireframe
+material.smoke = Smoke
+
+menu.goal = Goal
+menu.peace_on = peace
+
+# Jumps to things
+jump.go = Go there
+jump.click = Right click: go there
+jump.back = Back, {:.0f} m
+jump.done = You are here: {}
+jump.returned = You are back
+jump.not_now = Not possible right now
+jump.not_ready = The hub is still reading the level. Try again in a moment.
+jump.no_place = No free place beside: {}
