@@ -31,7 +31,7 @@ There are no spoiler covers: answers, codes and endings are shown openly.
 
 ## Use
 
-1. Download `SoSHub.dll` from the [latest release](https://github.com/RATWareLua/shards-of-solitude-ESP/releases/latest).
+1. Download `SoSHub.dll` from the [latest release](https://github.com/RATWareLua/shards-of-solitude-Hub/releases/latest).
 2. Start the game.
 3. Load the DLL into `Project_Exorcism-Win64-Shipping.exe` with any injector. Both `LoadLibrary` and manual mapping work:
    the DLL imports only `kernel32` and `user32` and has no TLS, SEH or C++ exceptions.
